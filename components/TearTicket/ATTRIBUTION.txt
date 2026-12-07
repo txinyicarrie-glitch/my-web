@@ -1,0 +1,3 @@
+TearTicket, React Bits. Original JavaScript + CSS component supplied by the user in this chat.
+The geometry and paper-fibre simulation are adapted for the existing plain-JavaScript website.
+Original source retained alongside this file. Reference: https://reactbits.dev

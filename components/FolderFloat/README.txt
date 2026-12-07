@@ -1,0 +1,2 @@
+Source: https://reactbits.dev/r/FolderFloat-JS-CSS.json
+JSX and CSS are the exact upstream files. The live vanilla-JS adapter is ../../hero.js and retains the folder geometry, hinge and timing from the original. Four note chips and their physics are replaced by the existing Welcome DOM. The listed matter-js 0.20.0 dependency is installed and integrity-verified in work/folder-float-build; no note physics is started for the Welcome window.
