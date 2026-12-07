@@ -1,0 +1,430 @@
+{
+  "created": "2026-12-08",
+  "files": [
+    {
+      "file": "assets/twelve/twelve-final.mp4",
+      "bytes": 20514865
+    },
+    {
+      "file": "assets/rush-hour/rush-hour-final.mp4",
+      "bytes": 19583940
+    },
+    {
+      "file": "assets/ae-showreel/ae-showreel.mp4",
+      "bytes": 7494872
+    },
+    {
+      "file": "assets/one-bite/one-bite-vi-1.png",
+      "bytes": 5833765
+    },
+    {
+      "file": "assets/one-bite/one-bite-vi-3.png",
+      "bytes": 5222637
+    },
+    {
+      "file": "assets/cassette-rush-hour.glb",
+      "bytes": 3824992
+    },
+    {
+      "file": "assets/cassette-twelve.glb",
+      "bytes": 3814908
+    },
+    {
+      "file": "assets/cassette-one-bite.glb",
+      "bytes": 3671900
+    },
+    {
+      "file": "assets/cassette-aftereffect-showreel.glb",
+      "bytes": 3634912
+    },
+    {
+      "file": "assets/cassette-twelve-pencil.png",
+      "bytes": 2743212
+    },
+    {
+      "file": "assets/cassette-one-bite-pencil.png",
+      "bytes": 2662801
+    },
+    {
+      "file": "assets/contact/cd-03.png",
+      "bytes": 2653241
+    },
+    {
+      "file": "assets/cassette-rush-hour-pencil.png",
+      "bytes": 2619858
+    },
+    {
+      "file": "assets/cassette-aftereffects-pencil.png",
+      "bytes": 2593954
+    },
+    {
+      "file": "assets/cassette-vibe-coding-pencil.png",
+      "bytes": 2385210
+    },
+    {
+      "file": "assets/one-bite/one-bite-vi-5.png",
+      "bytes": 1876401
+    },
+    {
+      "file": "assets/contact/phone-closed-sticker.png",
+      "bytes": 1860268
+    },
+    {
+      "file": "assets/contact/phone-open-sticker.png",
+      "bytes": 1800228
+    },
+    {
+      "file": "vendor/three.module.js",
+      "bytes": 1314681
+    },
+    {
+      "file": "assets/rush-hour/jungle-wip-wide.png",
+      "bytes": 1067966
+    },
+    {
+      "file": "assets/rush-hour/jungle-wip-pirate.png",
+      "bytes": 833069
+    },
+    {
+      "file": "assets/rush-hour/jungle-wip-obstacle.png",
+      "bytes": 706764
+    },
+    {
+      "file": "assets/cv/Xinyi_Tan_CV.pdf",
+      "bytes": 658345
+    },
+    {
+      "file": "assets/ae-showreel/image1.png",
+      "bytes": 432643
+    },
+    {
+      "file": "assets/ae-showreel/image7.png",
+      "bytes": 337543
+    },
+    {
+      "file": "assets/rush-hour/pocket-watch-model.png",
+      "bytes": 294296
+    },
+    {
+      "file": "assets/rush-hour/pocket-watch-wip.png",
+      "bytes": 229586
+    },
+    {
+      "file": "assets/ae-showreel/image6.png",
+      "bytes": 189200
+    },
+    {
+      "file": "assets/about/scrapbook/portrait-04.webp",
+      "bytes": 134344
+    },
+    {
+      "file": "assets/ae-showreel/book-page-turn.png",
+      "bytes": 130881
+    },
+    {
+      "file": "assets/about/scrapbook/portrait-07.webp",
+      "bytes": 128728
+    },
+    {
+      "file": "assets/about/scrapbook/portrait-02.webp",
+      "bytes": 126274
+    },
+    {
+      "file": "assets/about/scrapbook/portrait-06.webp",
+      "bytes": 119624
+    },
+    {
+      "file": "assets/ae-showreel/image2.png",
+      "bytes": 116725
+    },
+    {
+      "file": "vendor/GLTFLoader.js",
+      "bytes": 110268
+    },
+    {
+      "file": "assets/about/scrapbook/portrait-05.webp",
+      "bytes": 106240
+    },
+    {
+      "file": "404.html",
+      "bytes": 99907
+    },
+    {
+      "file": "assets/about/scrapbook/colored-pencil-board.svg",
+      "bytes": 88232
+    },
+    {
+      "file": "assets/twelve/scene-study.png",
+      "bytes": 81838
+    },
+    {
+      "file": "style.css",
+      "bytes": 79771
+    },
+    {
+      "file": "assets/rush-hour/jungle-early-test.jpeg",
+      "bytes": 72817
+    },
+    {
+      "file": "script.js",
+      "bytes": 68193
+    },
+    {
+      "file": "assets/about/scrapbook/colored-pencil-board-mobile.svg",
+      "bytes": 66230
+    },
+    {
+      "file": "assets/ae-showreel/image3.png",
+      "bytes": 63149
+    },
+    {
+      "file": "assets/twelve/light-test.png",
+      "bytes": 59234
+    },
+    {
+      "file": "assets/ae-showreel/image4.png",
+      "bytes": 52759
+    },
+    {
+      "file": "assets/twelve/effects-test.png",
+      "bytes": 48876
+    },
+    {
+      "file": "language.js",
+      "bytes": 43458
+    },
+    {
+      "file": "assets/twelve/galton-board.png",
+      "bytes": 38463
+    },
+    {
+      "file": "index.html",
+      "bytes": 34576
+    },
+    {
+      "file": "assets/hero/folder-back-unified.svg",
+      "bytes": 34527
+    },
+    {
+      "file": "assets/hero/sketch-star.svg",
+      "bytes": 34515
+    },
+    {
+      "file": "assets/hero/pencil-grain.svg",
+      "bytes": 33816
+    },
+    {
+      "file": "assets/ae-showreel/image5.png",
+      "bytes": 32721
+    },
+    {
+      "file": "vendor/BufferGeometryUtils.js",
+      "bytes": 31768
+    },
+    {
+      "file": "assets/software/after-effects.webp",
+      "bytes": 22480
+    },
+    {
+      "file": "assets/software/chatgpt.webp",
+      "bytes": 21364
+    },
+    {
+      "file": "components/TearTicket/TearTicket.original.jsx",
+      "bytes": 21210
+    },
+    {
+      "file": "assets/software/maya.webp",
+      "bytes": 21062
+    },
+    {
+      "file": "assets/software/substance-painter.webp",
+      "bytes": 20976
+    },
+    {
+      "file": "assets/software/illustrator.webp",
+      "bytes": 20936
+    },
+    {
+      "file": "assets/software/premiere-pro.webp",
+      "bytes": 20816
+    },
+    {
+      "file": "assets/software/doubao.webp",
+      "bytes": 20750
+    },
+    {
+      "file": "assets/software/blender.webp",
+      "bytes": 20230
+    },
+    {
+      "file": "assets/software/lovart.webp",
+      "bytes": 19274
+    },
+    {
+      "file": "assets/software/photoshop.webp",
+      "bytes": 19170
+    },
+    {
+      "file": "education-tear.js",
+      "bytes": 17168
+    },
+    {
+      "file": "components/FolderFloat/FolderFloat.jsx",
+      "bytes": 12981
+    },
+    {
+      "file": "about.js",
+      "bytes": 9672
+    },
+    {
+      "file": "cursor.js",
+      "bytes": 8064
+    },
+    {
+      "file": "components/FolderFloat/FolderFloat.css",
+      "bytes": 5966
+    },
+    {
+      "file": "hero-tags.js",
+      "bytes": 4547
+    },
+    {
+      "file": "components/TearTicket/TearTicket.original.css",
+      "bytes": 4150
+    },
+    {
+      "file": "washi.js",
+      "bytes": 3964
+    },
+    {
+      "file": "scroll.js",
+      "bytes": 3841
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-cherries.svg",
+      "bytes": 3314
+    },
+    {
+      "file": "contact.js",
+      "bytes": 3048
+    },
+    {
+      "file": "intro.js",
+      "bytes": 2598
+    },
+    {
+      "file": "archive-motion.js",
+      "bytes": 2263
+    },
+    {
+      "file": "assets/washi/vintage-floral.svg",
+      "bytes": 2123
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-flower.svg",
+      "bytes": 2106
+    },
+    {
+      "file": "components/FolderFloat/LICENSE.md",
+      "bytes": 2060
+    },
+    {
+      "file": "software.js",
+      "bytes": 2034
+    },
+    {
+      "file": "assets/washi/rose-stars.svg",
+      "bytes": 2015
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-ribbon.svg",
+      "bytes": 2012
+    },
+    {
+      "file": "phone.js",
+      "bytes": 1949
+    },
+    {
+      "file": "assets/about/scrapbook/unsw-pencil-crest.svg",
+      "bytes": 1845
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-envelope.svg",
+      "bytes": 1829
+    },
+    {
+      "file": "assets/washi/candy-stripe.svg",
+      "bytes": 1775
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-butterfly.svg",
+      "bytes": 1524
+    },
+    {
+      "file": "README.txt",
+      "bytes": 1562
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-heart.svg",
+      "bytes": 1414
+    },
+    {
+      "file": "assets/washi/sky-stripe.svg",
+      "bytes": 1349
+    },
+    {
+      "file": "assets/about/scrapbook/pencil-star.svg",
+      "bytes": 1312
+    },
+    {
+      "file": "vendor/LICENSE",
+      "bytes": 1081
+    },
+    {
+      "file": "assets/washi/cream-dots.svg",
+      "bytes": 1031
+    },
+    {
+      "file": "assets/washi/rose-gingham.svg",
+      "bytes": 670
+    },
+    {
+      "file": "assets/washi/lilac-check.svg",
+      "bytes": 636
+    },
+    {
+      "file": "hero.js",
+      "bytes": 624
+    },
+    {
+      "file": "startup.js",
+      "bytes": 613
+    },
+    {
+      "file": "focus.js",
+      "bytes": 553
+    },
+    {
+      "file": "assets/hero/pixel-heart-badge.svg",
+      "bytes": 505
+    },
+    {
+      "file": "components/FolderFloat/README.txt",
+      "bytes": 442
+    },
+    {
+      "file": "components/TearTicket/ATTRIBUTION.txt",
+      "bytes": 269
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 26
+    },
+    {
+      "file": ".nojekyll",
+      "bytes": 0
+    }
+  ],
+  "totalBytes": 103237194
+}
